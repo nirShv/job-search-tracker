@@ -1,42 +1,148 @@
 {
-  "requestId": "pm-search-2026-11-12-nayax-unattended-2c27f151",
-  "commitMessage": "Track Nayax Unattended Retail PM role verified Nov 12",
+  "requestId": "pm-work-search-2026-12-03-1e26bad7",
+  "commitMessage": "Track four PM roles found Dec 3 with tailored Yotpo and SeatPick CV links",
   "jobUpserts": [
     {
-      "id": "nov12-nayax-unattended-retail",
-      "company": "Nayax",
-      "role": "Product Manager – Unattended Retail",
-      "location": "Herzliya Hills, Israel; work model not confirmed",
-      "job": "https://www.nayax.com/careers/product/product-manager-unattended-retail/",
-      "match": 89,
-      "date": "2026-11-12",
+      "id": "dec03-yotpo-product-builder-8412583",
+      "company": "Yotpo",
+      "role": "Product Builder (0→1)",
+      "location": "Tel Aviv, Israel — hybrid",
+      "job": "https://www.yotpo.com/careers/gid-8412583/?gh_jid=8412583",
+      "match": 93,
+      "date": "2026-12-03",
+      "updated": "2026-12-03",
       "status": "active",
-      "updated": "2026-11-12",
-      "next": "Apply: prepare tailored CV on request (below 90); clarify unattended retail hardware domain and US strategic account overlap",
-      "note": "Apply (89). First seen Nov 5-6 2026, verified official listing Nov 12. PM 2+ years, PRDs/BRDs, payment flows, APIs, strategic US accounts, AI-assisted documentation and cross-functional execution fit Tapuhi/CallApp. Gaps: unattended retail/vending/IoT hardware, acquiring/chargebacks, enterprise US account delivery not verified. Different role from historical Nayax Project Manager – Retail (submitted)."
+      "cv": "Applications/2026-12-03/Nir_Shvarchberg_CV_Yotpo_Product_Builder.pdf",
+      "next": "Apply: tailored A4 CV is ready; highlight Tapuhi 0→1 and AI prototypes",
+      "note": "Apply (93). Verified on official Yotpo careers Dec 3. Built revenue-generating D2C product from zero at Tapuhi; customer discovery, eCommerce, product ownership, GTM and Cursor prototypes fit. Gaps: design-partner recruitment and production AI/LLM product ownership not verified. Separate role from submitted Yotpo UGC & AI PM."
+    },
+    {
+      "id": "dec03-seatpick-senior-pm-8227645a",
+      "company": "SeatPick",
+      "role": "Senior Product Manager – New Product",
+      "location": "Tel Aviv, Israel — hybrid",
+      "job": "https://jobs.ashbyhq.com/seatpick/8227645a-b177-4d6c-bf1e-26c786d694f6",
+      "match": 91,
+      "date": "2026-12-03",
+      "updated": "2026-12-03",
+      "status": "active",
+      "cv": "Applications/2026-12-03/Nir_Shvarchberg_CV_SeatPick_Senior_Product_Manager.pdf",
+      "next": "Apply: tailored A4 CV is ready; emphasize Tapuhi 0→1 and B2C launch",
+      "note": "Apply (91). Official SeatPick Ashby posting verified Dec 3. 0→1 D2C eCommerce launch, GTM, customer journeys, analytics and everyday AI tools fit. Gaps: no verified ticketing domain or growth ownership at SeatPick's 30M-user scale. Distinct from historical SeatPick Localization Project Manager role."
+    },
+    {
+      "id": "dec03-empathy-pm-998d4dfd",
+      "company": "Empathy",
+      "role": "Product Manager",
+      "location": "Tel Aviv, Israel — on-site",
+      "job": "https://jobs.ashbyhq.com/empathy/998d4dfd-1505-4884-935c-05238f4c4073",
+      "match": 88,
+      "date": "2026-12-03",
+      "updated": "2026-12-03",
+      "status": "active",
+      "next": "Consider applying with B2C and B2B SaaS CV; clarify on-site schedule and insurance-partner scope",
+      "note": "Apply (88). Official Ashby listing verified Dec 3. 2–4 years PM in startup, end-to-end customer and partner experiences, AI tools, data and cross-functional delivery match CallApp/Tapuhi and medical systems work. Gaps: direct life-insurance/caregiving domain and large insurer integrations not verified. On-site in Tel Aviv."
+    },
+    {
+      "id": "dec03-ashley-commerce-core-6230988004",
+      "company": "Ashley Digital",
+      "role": "Senior Product Manager – Commerce Core",
+      "location": "Tel Aviv, Israel; work model not stated",
+      "job": "https://job-boards.greenhouse.io/ashleydigital/jobs/6230988004",
+      "match": 87,
+      "date": "2026-12-03",
+      "updated": "2026-12-03",
+      "status": "active",
+      "next": "Consider: compare with prior Ashley application, then ask recruiter about separate Commerce Core team",
+      "note": "Consider (87). Official Greenhouse job 6230988004 verified Dec 3. Tapuhi cart/checkout/payments/order operations and CallApp payment/API integrations align. Major gap: proven ownership of high-scale multi-brand commerce platform and transactional infrastructure. Different job ID and Commerce Core domain from Ashley Digital e-commerce role submitted Sep 2026."
     }
   ],
   "detailUpserts": [
     {
-      "id": "nov12-nayax-unattended-retail",
+      "id": "dec03-yotpo-product-builder-8412583",
       "detail": {
-        "source": "Nayax official careers Product Manager – Unattended Retail; independently first seen Nov 5-6, 2026 (Scouter/ABL)",
-        "summary": "Own roadmap, feature prioritization and requirements for unattended micro-markets, kiosks and smart coolers, including payment experience and strategic US client rollout.",
-        "requirements": "2+ years PM; PRDs/BRDs/user stories; payment methods and checkout, hardware-software integrations; AI tools hands-on; excellent English; US timezone overlap. Unattended retail, acquiring, enterprise clients are advantages.",
+        "source": "Yotpo official careers, Product Builder gid-8412583, verified 2026-12-03",
+        "summary": "Build a new eCommerce product from problem discovery and first design partners through prototype, market validation, launch and revenue.",
+        "requirements": "End-to-end 0→1 product ownership, direct external customer discovery, business outcomes and revenue, technical fluency and AI prototyping; eCommerce, martech and founder background advantages.",
         "why": [
-          "Product discovery, PRDs, execution and roadmap ownership at Tapuhi and CallApp for Business",
-          "B2C checkout and payments API integration experience",
-          "B2B SaaS, CRM and cross-functional client/business requirements",
-          "Hands-on AI tools including Cursor and prototypes",
-          "Industrial Engineering degree and analytical product/project background"
+          "Founded and operated Tapuhi from customer need through launch and revenue",
+          "D2C eCommerce, supplier/customer feedback, pricing, checkout and GTM",
+          "Hands-on working prototypes with Cursor and AI tools",
+          "CallApp B2B SaaS product discovery, requirements and API integrations",
+          "Data-informed iteration and cross-functional delivery"
         ],
         "gaps": [
-          "No verified unattended retail, vending, IoT device or smart-cooler product experience",
-          "No verified acquiring, chargeback, payment-device or fraud/risk ownership",
-          "Direct ownership of US tier-one enterprise implementation not established"
+          "Recruiting formal design partners from a large brand ecosystem not documented",
+          "Production AI/LLM product ownership not verified; listed as a bonus"
         ],
         "recommendation": "Apply",
-        "scoreExplanation": "89%: close fit across payment flows, API/PRDs and AI-enabled product operations; hardware retail specialization and US strategic account delivery remain material gaps."
+        "scoreExplanation": "93%: direct 0→1 founder, eCommerce and builder fit; limited evidence for formal design-partner programs and shipped AI product."
+      }
+    },
+    {
+      "id": "dec03-seatpick-senior-pm-8227645a",
+      "detail": {
+        "source": "SeatPick official Ashby posting 8227645a-b177-4d6c-bf1e-26c786d694f6, verified 2026-12-03",
+        "summary": "Own a new B2C ticketing product from concept and market validation through launch, go-to-market, early growth and success metrics.",
+        "requirements": "5+ years PM in growth-oriented environment; daily AI tools; 0→1 startup ownership, data-driven decisions, B2C/eCommerce advantage.",
+        "why": [
+          "Tapuhi founder-led 0→1 D2C eCommerce product and business launch",
+          "Market need, customer feedback, GTM, payments and fulfillment ownership",
+          "CallApp web/mobile customer journeys and funnel analysis",
+          "GA4/Firebase and SQL analytical fluency",
+          "Hands-on AI tools and cross-functional execution"
+        ],
+        "gaps": [
+          "No verified ticketing, travel or live-events domain experience",
+          "No proven product growth ownership at tens-of-millions-user scale",
+          "Independent A/B testing program ownership not verified"
+        ],
+        "recommendation": "Apply",
+        "scoreExplanation": "91%: unusually close founder-led 0→1 B2C fit; scale and ticketing specialization remain gaps."
+      }
+    },
+    {
+      "id": "dec03-empathy-pm-998d4dfd",
+      "detail": {
+        "source": "Empathy official Ashby posting 998d4dfd-1505-4884-935c-05238f4c4073, verified 2026-12-03",
+        "summary": "Own B2C family and partner product experiences from discovery to launch and optimization across life insurers, wealth firms and banks.",
+        "requirements": "2–4 years PM in fast-moving startup; generalist, AI tools in daily work, data-led decisions and fluent English.",
+        "why": [
+          "End-to-end product ownership and cross-functional delivery",
+          "B2C journeys and B2B partner-facing experience",
+          "Data-informed UX and conversion improvements",
+          "Hands-on AI tool use and prototypes",
+          "Prior medical systems project work adds adjacent service context"
+        ],
+        "gaps": [
+          "Life-insurance and bereavement/caregiving domain not documented",
+          "Direct insurance carrier integrations and care-manager workflows not verified",
+          "On-site schedule requires confirmation"
+        ],
+        "recommendation": "Apply",
+        "scoreExplanation": "88%: strong generalist PM and user/partner experience; domain and work-model gaps keep below auto-CV threshold."
+      }
+    },
+    {
+      "id": "dec03-ashley-commerce-core-6230988004",
+      "detail": {
+        "source": "Ashley Digital official Greenhouse posting 6230988004, verified 2026-12-03",
+        "summary": "Own Commerce Core cart, pricing, promotions, checkout, payment integrations, order management and underlying APIs for a global multi-brand eCommerce platform.",
+        "requirements": "5+ years PM with complex eCommerce/platform ownership; high-scale transactional systems, multi-brand operations, API contracts and cross-functional leadership; AI commerce advantage.",
+        "why": [
+          "Tapuhi D2C storefront, checkout, payments, fulfillment and operations",
+          "CallApp invoicing, payment and CRM API integrations",
+          "Discovery, PRDs, roadmaps, UX, analytics and cross-team execution",
+          "Industrial engineering and operations background",
+          "AI-assisted prototyping and product work"
+        ],
+        "gaps": [
+          "High-scale, multi-brand commerce platform ownership not verified",
+          "Transaction infrastructure and architecture leadership at this scale not established",
+          "Prior Ashley Digital eCommerce application already submitted; verify separate team"
+        ],
+        "recommendation": "Consider",
+        "scoreExplanation": "87%: strong commerce and payment overlap, but high-scale platform requirement is a significant stretch."
       }
     }
   ],

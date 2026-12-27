@@ -1,151 +1,1164 @@
 {
-  "requestId": "pm-work-search-2026-12-03-1e26bad7",
-  "commitMessage": "Track four PM roles found Dec 3 with tailored Yotpo and SeatPick CV links",
+  "requestId": "close-apply-queue-20261227-d6c7aa1b",
+  "commitMessage": "Close 165 roles awaiting application at user's request on Dec 27, preserving applications and CV requests",
   "jobUpserts": [
     {
-      "id": "dec03-yotpo-product-builder-8412583",
-      "company": "Yotpo",
-      "role": "Product Builder (0→1)",
-      "location": "Tel Aviv, Israel — hybrid",
-      "job": "https://www.yotpo.com/careers/gid-8412583/?gh_jid=8412583",
-      "match": 93,
-      "date": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "active",
-      "cv": "Applications/2026-12-03/Nir_Shvarchberg_CV_Yotpo_Product_Builder.pdf",
-      "next": "Apply: tailored A4 CV is ready; highlight Tapuhi 0→1 and AI prototypes",
-      "note": "Apply (93). Verified on official Yotpo careers Dec 3. Built revenue-generating D2C product from zero at Tapuhi; customer discovery, eCommerce, product ownership, GTM and Cursor prototypes fit. Gaps: design-partner recruitment and production AI/LLM product ownership not verified. Separate role from submitted Yotpo UGC & AI PM."
-    },
-    {
-      "id": "dec03-seatpick-senior-pm-8227645a",
-      "company": "SeatPick",
-      "role": "Senior Product Manager – New Product",
-      "location": "Tel Aviv, Israel — hybrid",
-      "job": "https://jobs.ashbyhq.com/seatpick/8227645a-b177-4d6c-bf1e-26c786d694f6",
-      "match": 91,
-      "date": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "active",
-      "cv": "Applications/2026-12-03/Nir_Shvarchberg_CV_SeatPick_Senior_Product_Manager.pdf",
-      "next": "Apply: tailored A4 CV is ready; emphasize Tapuhi 0→1 and B2C launch",
-      "note": "Apply (91). Official SeatPick Ashby posting verified Dec 3. 0→1 D2C eCommerce launch, GTM, customer journeys, analytics and everyday AI tools fit. Gaps: no verified ticketing domain or growth ownership at SeatPick's 30M-user scale. Distinct from historical SeatPick Localization Project Manager role."
+      "id": "dec03-ashley-commerce-core-6230988004",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
     },
     {
       "id": "dec03-empathy-pm-998d4dfd",
-      "company": "Empathy",
-      "role": "Product Manager",
-      "location": "Tel Aviv, Israel — on-site",
-      "job": "https://jobs.ashbyhq.com/empathy/998d4dfd-1505-4884-935c-05238f4c4073",
-      "match": 88,
-      "date": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "active",
-      "next": "Consider applying with B2C and B2B SaaS CV; clarify on-site schedule and insurance-partner scope",
-      "note": "Apply (88). Official Ashby listing verified Dec 3. 2–4 years PM in startup, end-to-end customer and partner experiences, AI tools, data and cross-functional delivery match CallApp/Tapuhi and medical systems work. Gaps: direct life-insurance/caregiving domain and large insurer integrations not verified. On-site in Tel Aviv."
-    },
-    {
-      "id": "dec03-ashley-commerce-core-6230988004",
-      "company": "Ashley Digital",
-      "role": "Senior Product Manager – Commerce Core",
-      "location": "Tel Aviv, Israel; work model not stated",
-      "job": "https://job-boards.greenhouse.io/ashleydigital/jobs/6230988004",
-      "match": 87,
-      "date": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "active",
-      "next": "Consider: compare with prior Ashley application, then ask recruiter about separate Commerce Core team",
-      "note": "Consider (87). Official Greenhouse job 6230988004 verified Dec 3. Tapuhi cart/checkout/payments/order operations and CallApp payment/API integrations align. Major gap: proven ownership of high-scale multi-brand commerce platform and transactional infrastructure. Different job ID and Commerce Core domain from Ashley Digital e-commerce role submitted Sep 2026."
-    }
-  ],
-  "detailUpserts": [
-    {
-      "id": "dec03-yotpo-product-builder-8412583",
-      "detail": {
-        "source": "Yotpo official careers, Product Builder gid-8412583, verified 2026-12-03",
-        "summary": "Build a new eCommerce product from problem discovery and first design partners through prototype, market validation, launch and revenue.",
-        "requirements": "End-to-end 0→1 product ownership, direct external customer discovery, business outcomes and revenue, technical fluency and AI prototyping; eCommerce, martech and founder background advantages.",
-        "why": [
-          "Founded and operated Tapuhi from customer need through launch and revenue",
-          "D2C eCommerce, supplier/customer feedback, pricing, checkout and GTM",
-          "Hands-on working prototypes with Cursor and AI tools",
-          "CallApp B2B SaaS product discovery, requirements and API integrations",
-          "Data-informed iteration and cross-functional delivery"
-        ],
-        "gaps": [
-          "Recruiting formal design partners from a large brand ecosystem not documented",
-          "Production AI/LLM product ownership not verified; listed as a bonus"
-        ],
-        "recommendation": "Apply",
-        "scoreExplanation": "93%: direct 0→1 founder, eCommerce and builder fit; limited evidence for formal design-partner programs and shipped AI product."
-      }
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
     },
     {
       "id": "dec03-seatpick-senior-pm-8227645a",
-      "detail": {
-        "source": "SeatPick official Ashby posting 8227645a-b177-4d6c-bf1e-26c786d694f6, verified 2026-12-03",
-        "summary": "Own a new B2C ticketing product from concept and market validation through launch, go-to-market, early growth and success metrics.",
-        "requirements": "5+ years PM in growth-oriented environment; daily AI tools; 0→1 startup ownership, data-driven decisions, B2C/eCommerce advantage.",
-        "why": [
-          "Tapuhi founder-led 0→1 D2C eCommerce product and business launch",
-          "Market need, customer feedback, GTM, payments and fulfillment ownership",
-          "CallApp web/mobile customer journeys and funnel analysis",
-          "GA4/Firebase and SQL analytical fluency",
-          "Hands-on AI tools and cross-functional execution"
-        ],
-        "gaps": [
-          "No verified ticketing, travel or live-events domain experience",
-          "No proven product growth ownership at tens-of-millions-user scale",
-          "Independent A/B testing program ownership not verified"
-        ],
-        "recommendation": "Apply",
-        "scoreExplanation": "91%: unusually close founder-led 0→1 B2C fit; scale and ticketing specialization remain gaps."
-      }
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
     },
     {
-      "id": "dec03-empathy-pm-998d4dfd",
-      "detail": {
-        "source": "Empathy official Ashby posting 998d4dfd-1505-4884-935c-05238f4c4073, verified 2026-12-03",
-        "summary": "Own B2C family and partner product experiences from discovery to launch and optimization across life insurers, wealth firms and banks.",
-        "requirements": "2–4 years PM in fast-moving startup; generalist, AI tools in daily work, data-led decisions and fluent English.",
-        "why": [
-          "End-to-end product ownership and cross-functional delivery",
-          "B2C journeys and B2B partner-facing experience",
-          "Data-informed UX and conversion improvements",
-          "Hands-on AI tool use and prototypes",
-          "Prior medical systems project work adds adjacent service context"
-        ],
-        "gaps": [
-          "Life-insurance and bereavement/caregiving domain not documented",
-          "Direct insurance carrier integrations and care-manager workflows not verified",
-          "On-site schedule requires confirmation"
-        ],
-        "recommendation": "Apply",
-        "scoreExplanation": "88%: strong generalist PM and user/partner experience; domain and work-model gaps keep below auto-CV threshold."
-      }
+      "id": "dec03-yotpo-product-builder-8412583",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
     },
     {
-      "id": "dec03-ashley-commerce-core-6230988004",
-      "detail": {
-        "source": "Ashley Digital official Greenhouse posting 6230988004, verified 2026-12-03",
-        "summary": "Own Commerce Core cart, pricing, promotions, checkout, payment integrations, order management and underlying APIs for a global multi-brand eCommerce platform.",
-        "requirements": "5+ years PM with complex eCommerce/platform ownership; high-scale transactional systems, multi-brand operations, API contracts and cross-functional leadership; AI commerce advantage.",
-        "why": [
-          "Tapuhi D2C storefront, checkout, payments, fulfillment and operations",
-          "CallApp invoicing, payment and CRM API integrations",
-          "Discovery, PRDs, roadmaps, UX, analytics and cross-team execution",
-          "Industrial engineering and operations background",
-          "AI-assisted prototyping and product work"
-        ],
-        "gaps": [
-          "High-scale, multi-brand commerce platform ownership not verified",
-          "Transaction infrastructure and architecture leadership at this scale not established",
-          "Prior Ashley Digital eCommerce application already submitted; verify separate team"
-        ],
-        "recommendation": "Consider",
-        "scoreExplanation": "87%: strong commerce and payment overlap, but high-scale platform requirement is a significant stretch."
-      }
+      "id": "nov12-nayax-unattended-retail",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "nov11-april-growth-diy-82ee39db",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "nov10-huskeys-platform-experience-2eecb99f",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "nov10-fullpath-activation-52-27e",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "nov10-walkme-product-manager-4a69295b",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "nov09-similarweb-ai-transformation-pm-8273657",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "nov01-elad-product-manager-38624134",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct29-aitan-product-manager-c747c",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct29-wonderful-deployment-tooling-tpm-2bcdf568",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct29-gett-rider-app-senior-pm-c247d",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct28-malam-systems-pm-drushim-38603766",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct28-hp-digital-printing-pm-3169166",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct27-navan-senior-pm-flights-4483581577",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct26-monday-render-growth-pm-99f55839",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct25-nym-clinical-coding-pm",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct25-applied-ai-transformation-r2630808",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct22-finout-technical-pm-4481255562",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct22-trullion-pm-4480271184",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct21-shipin-cargo-pm-4476437904",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct19-guidde-builder-pm-4821256101",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct19-shavit-ai-pm-4479030748",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct18-firstconnect-insurtech",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct18-base44-pm",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct18-wix-editor-platform",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct18-fullpath-digital-ad",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct07-horizon-46935",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct07-idt-pos",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-01",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-02",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-03",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-04",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-05",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-06",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-07",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-08",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-09",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-10",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-11",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-12",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-13",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-14",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-15",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-16",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-17",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-18",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "oct01-19",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s29-4",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s29-5",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s24-1",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s23-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s22-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s22-1",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s21-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s21-1",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s20-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s17-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s16-3",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s16-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s16-1",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s15-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s13-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s12-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s10-4",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s10-3",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s08-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s08-1",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s07-3",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s07-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s06-4",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s06-3",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s05-4",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s05-3",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "l02-7",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "l02-8",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "o02-9",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s02-2",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s01-6",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s01-7",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s01-8",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s01-9",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s01-10",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s01-11",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s01-12",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s01-16",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "s01-17",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d31-7",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d31-8",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d31-9",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d29-5",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d29-6",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d29-7",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d29-8",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d30-8",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d30-11",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d30-12",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d30-13",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d27-10",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d27-11",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d27-12",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d27-13",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d27-14",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d26-6",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d26-7",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d26-8",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d25-6",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d25-7",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d25-8",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d25-9",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d25-10",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d25-11",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d25-12",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d23-8",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d23-9",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d23-10",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d23-11",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d23-12",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d23-13",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d23-14",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d23-15",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d23-16",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-3",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-4",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-5",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-6",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-7",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-8",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-9",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-10",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-11",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-12",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-13",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-14",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-15",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-16",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-17",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-18",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-19",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-20",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-21",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d21-22",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-3",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-6",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-7",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-8",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-10",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-12",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-13",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-14",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-15",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-16",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-18",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-19",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-20",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-21",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-22",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-23",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-24",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-27",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-28",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-29",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
+    },
+    {
+      "id": "d20-30",
+      "status": "inactive",
+      "reason": "המשרה נסגרה",
+      "updated": "2026-12-27",
+      "next": ""
     }
   ],
+  "detailUpserts": [],
   "removeJobIds": [],
   "removeDetailIds": []
 }
